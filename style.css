@@ -87,3 +87,55 @@ footer {
   margin-top: 40px;
   border-top: 1px solid #2e2e40;
 }
+
+/* MEDIA QUERIES PARA RESPONSIVIDADE */
+@media (max-width: 600px) {
+  main {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 1.4em;
+  }
+
+  p {
+    font-size: 0.9em;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 8px 16px;
+    width: 100%;
+  }
+
+  .news-section {
+    gap: 15px;
+  }
+
+  .news-card {
+    padding: 10px;
+  }
+
+  .news-card img {
+    height: 150px;
+  }
+
+  footer {
+    padding: 10px;
+    font-size: 0.8em;
+  }
+}
+
+@media (max-width: 400px) {
+  .news-card img {
+    height: 120px;
+  }
+
+  h1 {
+    font-size: 1.2em;
+  }
+
+  p {
+    font-size: 0.8em;
+  }
+}
